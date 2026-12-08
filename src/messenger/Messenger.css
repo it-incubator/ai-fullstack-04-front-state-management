@@ -1,0 +1,150 @@
+.messenger {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  height: calc(100vh - 45px);
+  text-align: left;
+  color: #1a1a1a;
+  background: #fff;
+  font-size: 14px;
+}
+
+.messenger__status {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: #888;
+}
+
+.messenger__chats {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-right: 1px solid #e5e5e5;
+}
+
+.messenger__chats-header,
+.messenger__dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 14px 16px;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.messenger__count {
+  font-weight: 400;
+  font-size: 12px;
+  color: #888;
+}
+
+.messenger__chat-list {
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.messenger__chat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 10px 16px;
+  border: 0;
+  border-bottom: 1px solid #f0f0f0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.messenger__chat:hover {
+  background: #f7f7f7;
+}
+
+.messenger__chat--active,
+.messenger__chat--active:hover {
+  background: #eef3ff;
+}
+
+.messenger__chat-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-weight: 600;
+}
+
+.messenger__chat-preview {
+  overflow: hidden;
+  color: #888;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.messenger__dialog {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.messenger__messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 16px;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.messenger__message {
+  max-width: 70%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #f1f1f1;
+}
+
+.messenger__message p {
+  margin: 0 0 4px;
+}
+
+.messenger__message time {
+  font-size: 11px;
+  color: #888;
+}
+
+.messenger__message--me {
+  align-self: flex-end;
+  background: #dbe7ff;
+}
+
+.messenger__message--them {
+  align-self: flex-start;
+}
+
+.messenger-switch {
+  display: flex;
+  gap: 8px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 14px;
+}
+
+.messenger-switch button {
+  padding: 4px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.messenger-switch button[aria-pressed='true'] {
+  background: #dbe7ff;
+  border-color: #9db8f5;
+}
